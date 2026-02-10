@@ -1,0 +1,2 @@
+Finding a solution for a graph with more than 12 vertices using the brute-force permutation method takes a long time. You can view the statistics by running the program with the -s flag. Choose a different algorithm.
+Cycle not found.

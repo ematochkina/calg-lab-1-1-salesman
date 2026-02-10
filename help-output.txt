@@ -1,0 +1,8 @@
+<input-file-name.txt> [-t]
+    Find a Hamiltonian cycle of minimum total cost
+      for graph from <input-file-name.txt> file.
+    With "- t" output the elapsed time.
+-s
+    Output statistics for the number of vertices n = 5, 10..15, 20, 50, 100.
+-h
+    Help.

@@ -1,0 +1,2 @@
+The graph has less than two vertices.
+Cycle not found.

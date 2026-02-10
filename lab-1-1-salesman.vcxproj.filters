@@ -1,0 +1,183 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Resource Files">
+      <UniqueIdentifier>{67DA6AB6-F800-4c08-8B7A-83BB121AAD01}</UniqueIdentifier>
+      <Extensions>rc;ico;cur;bmp;dlg;rc2;rct;bin;rgs;gif;jpg;jpeg;jpe;resx;tiff;tif;png;wav;mfcribbon-ms</Extensions>
+    </Filter>
+    <Filter Include="test-data">
+      <UniqueIdentifier>{27b49841-f512-47eb-8f30-95075183ea71}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="test-data\comand-arguments">
+      <UniqueIdentifier>{3a7d451a-be70-4fd2-a5aa-fe16a3c1f7e3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="test-data\input-file">
+      <UniqueIdentifier>{e3a7ee55-a605-4b88-b38b-58b32b06c7c4}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="test-data\algorithm">
+      <UniqueIdentifier>{2cce55e2-f905-4674-97e7-4e803fc055d1}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="test.bat">
+      <Filter>Source Files</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="Graph.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="Graph.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <Text Include="empty.txt">
+      <Filter>test-data\input-file</Filter>
+    </Text>
+    <Text Include="empty-output.txt">
+      <Filter>test-data\input-file</Filter>
+    </Text>
+    <Text Include="equivalent.txt">
+      <Filter>test-data\algorithm</Filter>
+    </Text>
+    <Text Include="equivalent-output.txt">
+      <Filter>test-data\algorithm</Filter>
+    </Text>
+    <Text Include="exist-invalid-element.txt">
+      <Filter>test-data\input-file</Filter>
+    </Text>
+    <Text Include="exist-invalid-element-output.txt">
+      <Filter>test-data\input-file</Filter>
+    </Text>
+    <Text Include="help-output.txt">
+      <Filter>test-data\comand-arguments</Filter>
+    </Text>
+    <Text Include="invalid-matrix-size.txt">
+      <Filter>test-data\input-file</Filter>
+    </Text>
+    <Text Include="invalid-matrix-size-output.txt">
+      <Filter>test-data\input-file</Filter>
+    </Text>
+    <Text Include="min-vertices-full-graph.txt">
+      <Filter>test-data\algorithm</Filter>
+    </Text>
+    <Text Include="min-vertices-full-graph-output.txt">
+      <Filter>test-data\algorithm</Filter>
+    </Text>
+    <Text Include="more-one-cycle.txt">
+      <Filter>test-data\algorithm</Filter>
+    </Text>
+    <Text Include="more-one-cycle-output.txt">
+      <Filter>test-data\algorithm</Filter>
+    </Text>
+    <Text Include="no-exist-input-file-output.txt">
+      <Filter>test-data\input-file</Filter>
+    </Text>
+    <Text Include="not-enough-elements-in-row.txt">
+      <Filter>test-data\input-file</Filter>
+    </Text>
+    <Text Include="not-enough-elements-in-row-output.txt">
+      <Filter>test-data\input-file</Filter>
+    </Text>
+    <Text Include="not-enough-row.txt">
+      <Filter>test-data\input-file</Filter>
+    </Text>
+    <Text Include="not-enough-row-output.txt">
+      <Filter>test-data\input-file</Filter>
+    </Text>
+    <Text Include="unknown-input-output.txt">
+      <Filter>test-data\comand-arguments</Filter>
+    </Text>
+    <Text Include="not-full-with-cycle.txt">
+      <Filter>test-data\algorithm</Filter>
+    </Text>
+    <Text Include="not-full-with-cycle-output.txt">
+      <Filter>test-data\algorithm</Filter>
+    </Text>
+    <Text Include="one-vertice.txt">
+      <Filter>test-data\algorithm</Filter>
+    </Text>
+    <Text Include="one-vertice-output.txt">
+      <Filter>test-data\algorithm</Filter>
+    </Text>
+    <Text Include="two-components.txt">
+      <Filter>test-data\algorithm</Filter>
+    </Text>
+    <Text Include="two-components-output.txt">
+      <Filter>test-data\algorithm</Filter>
+    </Text>
+    <Text Include="without-cycle.txt">
+      <Filter>test-data\algorithm</Filter>
+    </Text>
+    <Text Include="without-cycle-output.txt">
+      <Filter>test-data\algorithm</Filter>
+    </Text>
+    <Text Include="two-vertices-in-undirected.txt">
+      <Filter>test-data\algorithm</Filter>
+    </Text>
+    <Text Include="two-vertices-in-undirected-output.txt">
+      <Filter>test-data\algorithm</Filter>
+    </Text>
+    <Text Include="two-vertices-in-directed.txt">
+      <Filter>test-data\algorithm</Filter>
+    </Text>
+    <Text Include="two-vertices-in-directed-output.txt">
+      <Filter>test-data\algorithm</Filter>
+    </Text>
+    <Text Include="more-then-12-vertices.txt">
+      <Filter>test-data\algorithm</Filter>
+    </Text>
+    <Text Include="more-then-12-vertices-output.txt">
+      <Filter>test-data\algorithm</Filter>
+    </Text>
+    <Text Include="directed-with-optimal.txt">
+      <Filter>test-data\algorithm</Filter>
+    </Text>
+    <Text Include="directed-with-optimal-output.txt">
+      <Filter>test-data\algorithm</Filter>
+    </Text>
+  </ItemGroup>
+  <ItemGroup>
+    <Image Include="without-cycle.png">
+      <Filter>test-data\algorithm</Filter>
+    </Image>
+    <Image Include="two-vertices-in-undirected.png">
+      <Filter>test-data\algorithm</Filter>
+    </Image>
+    <Image Include="two-vertices-in-directed.png">
+      <Filter>test-data\algorithm</Filter>
+    </Image>
+    <Image Include="two-components.png">
+      <Filter>test-data\algorithm</Filter>
+    </Image>
+    <Image Include="one-vertice.png">
+      <Filter>test-data\algorithm</Filter>
+    </Image>
+    <Image Include="not-full-with-cycle.png">
+      <Filter>test-data\algorithm</Filter>
+    </Image>
+    <Image Include="more-one-cycle.png">
+      <Filter>test-data\algorithm</Filter>
+    </Image>
+    <Image Include="min-vertices-full-graph.png">
+      <Filter>test-data\algorithm</Filter>
+    </Image>
+    <Image Include="equivalent.png">
+      <Filter>test-data\algorithm</Filter>
+    </Image>
+  </ItemGroup>
+</Project>
